@@ -1,0 +1,61 @@
+store_id,store_name,chain,island,delivery_window
+S001,Store 001,Local Grocer A,Hawaii,Midday
+S002,Store 002,Retailer C,Oahu,AM
+S003,Store 003,Club Chain B,Hawaii,Midday
+S004,Store 004,Local Grocer A,Oahu,Midday
+S005,Store 005,Club Chain B,Maui,AM
+S006,Store 006,Club Chain B,Kauai,PM
+S007,Store 007,Club Chain B,Oahu,Midday
+S008,Store 008,Retailer C,Maui,Midday
+S009,Store 009,Local Grocer A,Oahu,PM
+S010,Store 010,Retailer C,Oahu,Midday
+S011,Store 011,Local Grocer A,Oahu,AM
+S012,Store 012,Local Grocer A,Oahu,PM
+S013,Store 013,Local Grocer A,Oahu,Midday
+S014,Store 014,Local Grocer A,Oahu,PM
+S015,Store 015,Local Grocer A,Oahu,Midday
+S016,Store 016,Local Grocer A,Hawaii,Midday
+S017,Store 017,Club Chain B,Kauai,Midday
+S018,Store 018,Local Grocer A,Kauai,AM
+S019,Store 019,Club Chain B,Oahu,AM
+S020,Store 020,Club Chain B,Oahu,Midday
+S021,Store 021,Local Grocer A,Oahu,PM
+S022,Store 022,Club Chain B,Oahu,AM
+S023,Store 023,Club Chain B,Maui,PM
+S024,Store 024,Club Chain B,Maui,Midday
+S025,Store 025,Club Chain B,Kauai,PM
+S026,Store 026,Local Grocer A,Hawaii,Midday
+S027,Store 027,Club Chain B,Oahu,Midday
+S028,Store 028,Local Grocer A,Oahu,AM
+S029,Store 029,Local Grocer A,Oahu,PM
+S030,Store 030,Local Grocer A,Oahu,AM
+S031,Store 031,Retailer C,Oahu,PM
+S032,Store 032,Retailer C,Oahu,PM
+S033,Store 033,Club Chain B,Oahu,Midday
+S034,Store 034,Club Chain B,Maui,AM
+S035,Store 035,Retailer C,Hawaii,Midday
+S036,Store 036,Local Grocer A,Oahu,AM
+S037,Store 037,Local Grocer A,Oahu,Midday
+S038,Store 038,Club Chain B,Oahu,PM
+S039,Store 039,Retailer C,Oahu,PM
+S040,Store 040,Club Chain B,Oahu,AM
+S041,Store 041,Local Grocer A,Hawaii,PM
+S042,Store 042,Club Chain B,Hawaii,Midday
+S043,Store 043,Retailer C,Oahu,Midday
+S044,Store 044,Club Chain B,Hawaii,PM
+S045,Store 045,Local Grocer A,Oahu,AM
+S046,Store 046,Retailer C,Hawaii,PM
+S047,Store 047,Local Grocer A,Hawaii,Midday
+S048,Store 048,Local Grocer A,Oahu,AM
+S049,Store 049,Club Chain B,Hawaii,AM
+S050,Store 050,Retailer C,Maui,Midday
+S051,Store 051,Club Chain B,Hawaii,Midday
+S052,Store 052,Local Grocer A,Kauai,AM
+S053,Store 053,Club Chain B,Oahu,Midday
+S054,Store 054,Club Chain B,Oahu,PM
+S055,Store 055,Club Chain B,Hawaii,PM
+S056,Store 056,Club Chain B,Oahu,PM
+S057,Store 057,Local Grocer A,Oahu,PM
+S058,Store 058,Club Chain B,Hawaii,AM
+S059,Store 059,Club Chain B,Oahu,AM
+S060,Store 060,Retailer C,Hawaii,Midday

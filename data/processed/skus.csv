@@ -1,0 +1,241 @@
+sku,description,category,vendor_id,vendor_name,uom,shelf_life_days,base_cost,case_pack
+SKU0001,Meat Item 0001,Meat,V020,Mainland Supplier 20,LB,7,2.86,1
+SKU0002,Deli Item 0002,Deli,V021,Mainland Supplier 21,CS,3,4.16,6
+SKU0003,Fresh Produce Item 0003,Fresh Produce,V018,HFA Supplier 18,LB,7,5.28,10
+SKU0004,Deli Item 0004,Deli,V025,Mainland Supplier 25,CS,19,5.84,12
+SKU0005,Deli Item 0005,Deli,V011,HFA Supplier 11,EA,13,8.41,24
+SKU0006,Bakery Item 0006,Bakery,V003,HFA Supplier 03,CS,12,4.3,12
+SKU0007,Meat Item 0007,Meat,V023,HFA Supplier 23,CS,13,5.07,1
+SKU0008,Deli Item 0008,Deli,V023,HFA Supplier 23,LB,4,2.27,24
+SKU0009,Fresh Produce Item 0009,Fresh Produce,V007,HFA Supplier 07,LB,10,3.27,6
+SKU0010,Meat Item 0010,Meat,V025,Mainland Supplier 25,CS,13,2.22,6
+SKU0011,Fresh Produce Item 0011,Fresh Produce,V007,HFA Supplier 07,CS,18,9.26,8
+SKU0012,Meat Item 0012,Meat,V027,HFA Supplier 27,LB,12,1.57,8
+SKU0013,Dairy Item 0013,Dairy,V006,HFA Supplier 06,EA,11,4.59,6
+SKU0014,Fresh Produce Item 0014,Fresh Produce,V021,Mainland Supplier 21,LB,19,5.67,8
+SKU0015,Bakery Item 0015,Bakery,V006,HFA Supplier 06,LB,13,3.61,12
+SKU0016,Deli Item 0016,Deli,V028,Mainland Supplier 28,LB,14,3.64,10
+SKU0017,Deli Item 0017,Deli,V022,Mainland Supplier 22,LB,18,4.52,6
+SKU0018,Meat Item 0018,Meat,V026,Mainland Supplier 26,LB,18,5.41,12
+SKU0019,Fresh Produce Item 0019,Fresh Produce,V017,HFA Supplier 17,EA,13,1.55,6
+SKU0020,Seafood Item 0020,Seafood,V009,HFA Supplier 09,CS,6,3.55,6
+SKU0021,Fresh Produce Item 0021,Fresh Produce,V019,Mainland Supplier 19,LB,13,7.37,24
+SKU0022,Fresh Produce Item 0022,Fresh Produce,V011,HFA Supplier 11,CS,14,4.03,8
+SKU0023,Seafood Item 0023,Seafood,V010,HFA Supplier 10,LB,5,2.36,12
+SKU0024,Meat Item 0024,Meat,V015,HFA Supplier 15,CS,10,5.66,12
+SKU0025,Fresh Produce Item 0025,Fresh Produce,V024,Mainland Supplier 24,CS,12,4.11,8
+SKU0026,Fresh Produce Item 0026,Fresh Produce,V009,HFA Supplier 09,CS,13,1.29,12
+SKU0027,Meat Item 0027,Meat,V026,Mainland Supplier 26,CS,6,12.17,1
+SKU0028,Meat Item 0028,Meat,V020,Mainland Supplier 20,LB,15,1.95,12
+SKU0029,Seafood Item 0029,Seafood,V001,Mainland Supplier 01,CS,5,5.98,24
+SKU0030,Dairy Item 0030,Dairy,V028,Mainland Supplier 28,LB,9,7.1,12
+SKU0031,Deli Item 0031,Deli,V012,HFA Supplier 12,LB,6,4.21,6
+SKU0032,Seafood Item 0032,Seafood,V028,Mainland Supplier 28,EA,12,3.21,12
+SKU0033,Bakery Item 0033,Bakery,V001,Mainland Supplier 01,CS,14,8.68,10
+SKU0034,Fresh Produce Item 0034,Fresh Produce,V025,Mainland Supplier 25,CS,11,9.27,10
+SKU0035,Meat Item 0035,Meat,V013,HFA Supplier 13,CS,4,3.07,24
+SKU0036,Dairy Item 0036,Dairy,V008,Mainland Supplier 08,CS,8,5.24,6
+SKU0037,Seafood Item 0037,Seafood,V008,Mainland Supplier 08,CS,4,4.38,6
+SKU0038,Bakery Item 0038,Bakery,V011,HFA Supplier 11,LB,15,2.02,24
+SKU0039,Dairy Item 0039,Dairy,V024,Mainland Supplier 24,EA,13,8.44,6
+SKU0040,Bakery Item 0040,Bakery,V001,Mainland Supplier 01,CS,9,2.58,24
+SKU0041,Bakery Item 0041,Bakery,V002,Mainland Supplier 02,EA,6,4.17,10
+SKU0042,Fresh Produce Item 0042,Fresh Produce,V023,HFA Supplier 23,LB,7,6.41,6
+SKU0043,Fresh Produce Item 0043,Fresh Produce,V022,Mainland Supplier 22,EA,7,5.17,12
+SKU0044,Meat Item 0044,Meat,V020,Mainland Supplier 20,EA,5,2.66,6
+SKU0045,Dairy Item 0045,Dairy,V005,HFA Supplier 05,CS,11,3.72,24
+SKU0046,Dairy Item 0046,Dairy,V020,Mainland Supplier 20,EA,9,5.63,12
+SKU0047,Meat Item 0047,Meat,V028,Mainland Supplier 28,LB,15,3.52,1
+SKU0048,Dairy Item 0048,Dairy,V025,Mainland Supplier 25,LB,6,11.71,12
+SKU0049,Dairy Item 0049,Dairy,V024,Mainland Supplier 24,CS,4,6.13,1
+SKU0050,Bakery Item 0050,Bakery,V027,HFA Supplier 27,CS,12,7.3,1
+SKU0051,Fresh Produce Item 0051,Fresh Produce,V026,Mainland Supplier 26,EA,17,3.51,1
+SKU0052,Bakery Item 0052,Bakery,V002,Mainland Supplier 02,CS,12,3.08,8
+SKU0053,Deli Item 0053,Deli,V008,Mainland Supplier 08,EA,14,5.97,24
+SKU0054,Deli Item 0054,Deli,V008,Mainland Supplier 08,EA,18,9.86,10
+SKU0055,Fresh Produce Item 0055,Fresh Produce,V015,HFA Supplier 15,LB,15,6.73,12
+SKU0056,Meat Item 0056,Meat,V011,HFA Supplier 11,EA,7,7.03,1
+SKU0057,Dairy Item 0057,Dairy,V015,HFA Supplier 15,LB,4,2.89,6
+SKU0058,Meat Item 0058,Meat,V008,Mainland Supplier 08,CS,10,3.95,8
+SKU0059,Bakery Item 0059,Bakery,V022,Mainland Supplier 22,LB,9,2.44,1
+SKU0060,Deli Item 0060,Deli,V009,HFA Supplier 09,CS,14,10.58,12
+SKU0061,Bakery Item 0061,Bakery,V025,Mainland Supplier 25,CS,13,2.74,8
+SKU0062,Bakery Item 0062,Bakery,V008,Mainland Supplier 08,EA,17,5.94,1
+SKU0063,Dairy Item 0063,Dairy,V018,HFA Supplier 18,LB,11,4.68,10
+SKU0064,Bakery Item 0064,Bakery,V014,Mainland Supplier 14,EA,17,12.34,12
+SKU0065,Fresh Produce Item 0065,Fresh Produce,V022,Mainland Supplier 22,LB,11,14.97,24
+SKU0066,Dairy Item 0066,Dairy,V015,HFA Supplier 15,CS,12,4.04,6
+SKU0067,Dairy Item 0067,Dairy,V020,Mainland Supplier 20,CS,14,5.2,6
+SKU0068,Bakery Item 0068,Bakery,V016,HFA Supplier 16,LB,6,9.46,8
+SKU0069,Meat Item 0069,Meat,V020,Mainland Supplier 20,CS,14,5.21,8
+SKU0070,Meat Item 0070,Meat,V020,Mainland Supplier 20,LB,10,2.58,6
+SKU0071,Dairy Item 0071,Dairy,V027,HFA Supplier 27,CS,6,5.3,8
+SKU0072,Fresh Produce Item 0072,Fresh Produce,V016,HFA Supplier 16,CS,17,4.25,24
+SKU0073,Meat Item 0073,Meat,V016,HFA Supplier 16,CS,8,11.72,12
+SKU0074,Meat Item 0074,Meat,V028,Mainland Supplier 28,EA,13,6.76,1
+SKU0075,Seafood Item 0075,Seafood,V015,HFA Supplier 15,LB,12,11.08,10
+SKU0076,Seafood Item 0076,Seafood,V012,HFA Supplier 12,LB,15,3.78,10
+SKU0077,Bakery Item 0077,Bakery,V015,HFA Supplier 15,EA,16,4.22,24
+SKU0078,Fresh Produce Item 0078,Fresh Produce,V024,Mainland Supplier 24,CS,12,11.68,8
+SKU0079,Fresh Produce Item 0079,Fresh Produce,V012,HFA Supplier 12,LB,16,10.01,24
+SKU0080,Seafood Item 0080,Seafood,V009,HFA Supplier 09,EA,6,3.76,8
+SKU0081,Bakery Item 0081,Bakery,V024,Mainland Supplier 24,CS,14,2.59,1
+SKU0082,Fresh Produce Item 0082,Fresh Produce,V019,Mainland Supplier 19,LB,15,2.95,8
+SKU0083,Meat Item 0083,Meat,V005,HFA Supplier 05,CS,3,9.42,1
+SKU0084,Seafood Item 0084,Seafood,V011,HFA Supplier 11,EA,13,7.17,12
+SKU0085,Seafood Item 0085,Seafood,V015,HFA Supplier 15,EA,10,15.69,12
+SKU0086,Dairy Item 0086,Dairy,V025,Mainland Supplier 25,EA,8,2.05,1
+SKU0087,Meat Item 0087,Meat,V008,Mainland Supplier 08,CS,3,2.54,8
+SKU0088,Meat Item 0088,Meat,V025,Mainland Supplier 25,EA,9,5.44,8
+SKU0089,Bakery Item 0089,Bakery,V004,HFA Supplier 04,LB,13,5.67,8
+SKU0090,Dairy Item 0090,Dairy,V002,Mainland Supplier 02,EA,8,6.01,6
+SKU0091,Dairy Item 0091,Dairy,V016,HFA Supplier 16,CS,4,4.17,8
+SKU0092,Dairy Item 0092,Dairy,V022,Mainland Supplier 22,EA,11,8.29,8
+SKU0093,Meat Item 0093,Meat,V028,Mainland Supplier 28,CS,5,19.37,6
+SKU0094,Meat Item 0094,Meat,V023,HFA Supplier 23,CS,13,11.28,1
+SKU0095,Dairy Item 0095,Dairy,V028,Mainland Supplier 28,CS,9,5.18,6
+SKU0096,Dairy Item 0096,Dairy,V014,Mainland Supplier 14,CS,9,4.89,10
+SKU0097,Fresh Produce Item 0097,Fresh Produce,V010,HFA Supplier 10,EA,12,3.28,24
+SKU0098,Dairy Item 0098,Dairy,V002,Mainland Supplier 02,LB,6,4.93,12
+SKU0099,Bakery Item 0099,Bakery,V014,Mainland Supplier 14,CS,13,1.65,24
+SKU0100,Bakery Item 0100,Bakery,V025,Mainland Supplier 25,LB,19,11.26,10
+SKU0101,Deli Item 0101,Deli,V010,HFA Supplier 10,LB,15,4.71,10
+SKU0102,Fresh Produce Item 0102,Fresh Produce,V007,HFA Supplier 07,LB,18,2.54,12
+SKU0103,Seafood Item 0103,Seafood,V009,HFA Supplier 09,CS,10,5.43,24
+SKU0104,Bakery Item 0104,Bakery,V023,HFA Supplier 23,LB,12,5.54,10
+SKU0105,Deli Item 0105,Deli,V013,HFA Supplier 13,LB,19,6.51,6
+SKU0106,Bakery Item 0106,Bakery,V022,Mainland Supplier 22,LB,14,3.42,12
+SKU0107,Deli Item 0107,Deli,V012,HFA Supplier 12,CS,10,5.74,24
+SKU0108,Seafood Item 0108,Seafood,V004,HFA Supplier 04,LB,8,3.41,24
+SKU0109,Bakery Item 0109,Bakery,V006,HFA Supplier 06,LB,22,6.58,6
+SKU0110,Fresh Produce Item 0110,Fresh Produce,V025,Mainland Supplier 25,CS,16,6.13,6
+SKU0111,Seafood Item 0111,Seafood,V020,Mainland Supplier 20,CS,11,4.54,10
+SKU0112,Deli Item 0112,Deli,V006,HFA Supplier 06,LB,17,3.55,1
+SKU0113,Seafood Item 0113,Seafood,V027,HFA Supplier 27,LB,7,1.78,12
+SKU0114,Seafood Item 0114,Seafood,V022,Mainland Supplier 22,EA,3,3.6,8
+SKU0115,Fresh Produce Item 0115,Fresh Produce,V012,HFA Supplier 12,CS,14,2.55,24
+SKU0116,Bakery Item 0116,Bakery,V013,HFA Supplier 13,LB,20,3.38,1
+SKU0117,Seafood Item 0117,Seafood,V003,HFA Supplier 03,CS,10,4.76,24
+SKU0118,Deli Item 0118,Deli,V018,HFA Supplier 18,EA,10,2.86,1
+SKU0119,Deli Item 0119,Deli,V014,Mainland Supplier 14,CS,13,10.88,24
+SKU0120,Deli Item 0120,Deli,V010,HFA Supplier 10,CS,17,3.9,24
+SKU0121,Seafood Item 0121,Seafood,V026,Mainland Supplier 26,EA,12,1.98,10
+SKU0122,Deli Item 0122,Deli,V013,HFA Supplier 13,CS,20,4.43,10
+SKU0123,Bakery Item 0123,Bakery,V012,HFA Supplier 12,EA,14,7.28,1
+SKU0124,Seafood Item 0124,Seafood,V010,HFA Supplier 10,LB,11,7.47,6
+SKU0125,Fresh Produce Item 0125,Fresh Produce,V010,HFA Supplier 10,CS,10,3.08,8
+SKU0126,Dairy Item 0126,Dairy,V006,HFA Supplier 06,LB,5,2.66,24
+SKU0127,Dairy Item 0127,Dairy,V016,HFA Supplier 16,LB,8,3.28,6
+SKU0128,Fresh Produce Item 0128,Fresh Produce,V015,HFA Supplier 15,CS,9,4.77,10
+SKU0129,Dairy Item 0129,Dairy,V010,HFA Supplier 10,LB,11,4.42,1
+SKU0130,Seafood Item 0130,Seafood,V008,Mainland Supplier 08,LB,12,4.17,10
+SKU0131,Dairy Item 0131,Dairy,V009,HFA Supplier 09,LB,5,5.56,8
+SKU0132,Meat Item 0132,Meat,V026,Mainland Supplier 26,EA,8,8.14,1
+SKU0133,Bakery Item 0133,Bakery,V009,HFA Supplier 09,LB,18,3.33,6
+SKU0134,Dairy Item 0134,Dairy,V018,HFA Supplier 18,CS,11,6.63,10
+SKU0135,Fresh Produce Item 0135,Fresh Produce,V015,HFA Supplier 15,EA,14,4.74,1
+SKU0136,Deli Item 0136,Deli,V002,Mainland Supplier 02,EA,9,3.18,8
+SKU0137,Dairy Item 0137,Dairy,V006,HFA Supplier 06,CS,6,6.88,1
+SKU0138,Seafood Item 0138,Seafood,V017,HFA Supplier 17,CS,9,4.63,24
+SKU0139,Meat Item 0139,Meat,V018,HFA Supplier 18,EA,13,8.99,6
+SKU0140,Seafood Item 0140,Seafood,V002,Mainland Supplier 02,LB,5,11.35,12
+SKU0141,Dairy Item 0141,Dairy,V014,Mainland Supplier 14,CS,12,5.49,24
+SKU0142,Dairy Item 0142,Dairy,V003,HFA Supplier 03,EA,11,2.66,10
+SKU0143,Dairy Item 0143,Dairy,V017,HFA Supplier 17,CS,13,7.83,1
+SKU0144,Bakery Item 0144,Bakery,V026,Mainland Supplier 26,LB,18,3.74,10
+SKU0145,Meat Item 0145,Meat,V028,Mainland Supplier 28,LB,3,9.6,6
+SKU0146,Meat Item 0146,Meat,V014,Mainland Supplier 14,EA,10,12.33,8
+SKU0147,Fresh Produce Item 0147,Fresh Produce,V025,Mainland Supplier 25,EA,16,5.98,1
+SKU0148,Dairy Item 0148,Dairy,V015,HFA Supplier 15,EA,13,13.57,10
+SKU0149,Fresh Produce Item 0149,Fresh Produce,V003,HFA Supplier 03,CS,11,7.56,24
+SKU0150,Fresh Produce Item 0150,Fresh Produce,V006,HFA Supplier 06,LB,13,4.05,8
+SKU0151,Dairy Item 0151,Dairy,V023,HFA Supplier 23,CS,6,10.38,10
+SKU0152,Dairy Item 0152,Dairy,V018,HFA Supplier 18,LB,6,9.18,1
+SKU0153,Dairy Item 0153,Dairy,V015,HFA Supplier 15,EA,14,8.46,8
+SKU0154,Bakery Item 0154,Bakery,V026,Mainland Supplier 26,EA,14,6.54,1
+SKU0155,Fresh Produce Item 0155,Fresh Produce,V002,Mainland Supplier 02,LB,7,1.68,8
+SKU0156,Seafood Item 0156,Seafood,V017,HFA Supplier 17,CS,4,1.69,6
+SKU0157,Bakery Item 0157,Bakery,V018,HFA Supplier 18,EA,15,7.82,12
+SKU0158,Dairy Item 0158,Dairy,V021,Mainland Supplier 21,EA,7,3.05,10
+SKU0159,Bakery Item 0159,Bakery,V016,HFA Supplier 16,LB,13,9.02,10
+SKU0160,Bakery Item 0160,Bakery,V021,Mainland Supplier 21,LB,11,1.2,12
+SKU0161,Fresh Produce Item 0161,Fresh Produce,V014,Mainland Supplier 14,CS,11,4.44,1
+SKU0162,Bakery Item 0162,Bakery,V018,HFA Supplier 18,EA,11,3.81,10
+SKU0163,Seafood Item 0163,Seafood,V022,Mainland Supplier 22,CS,8,4.4,24
+SKU0164,Bakery Item 0164,Bakery,V025,Mainland Supplier 25,EA,14,12.04,1
+SKU0165,Bakery Item 0165,Bakery,V024,Mainland Supplier 24,LB,18,5.78,6
+SKU0166,Fresh Produce Item 0166,Fresh Produce,V002,Mainland Supplier 02,EA,17,8.89,8
+SKU0167,Dairy Item 0167,Dairy,V009,HFA Supplier 09,EA,19,11.62,24
+SKU0168,Deli Item 0168,Deli,V009,HFA Supplier 09,LB,20,3.03,8
+SKU0169,Meat Item 0169,Meat,V025,Mainland Supplier 25,CS,12,2.68,8
+SKU0170,Meat Item 0170,Meat,V016,HFA Supplier 16,LB,7,5.48,10
+SKU0171,Fresh Produce Item 0171,Fresh Produce,V006,HFA Supplier 06,LB,10,8.76,6
+SKU0172,Fresh Produce Item 0172,Fresh Produce,V010,HFA Supplier 10,LB,10,6.55,10
+SKU0173,Meat Item 0173,Meat,V009,HFA Supplier 09,EA,3,7.64,8
+SKU0174,Bakery Item 0174,Bakery,V017,HFA Supplier 17,EA,21,3.2,10
+SKU0175,Fresh Produce Item 0175,Fresh Produce,V014,Mainland Supplier 14,CS,10,7.21,6
+SKU0176,Fresh Produce Item 0176,Fresh Produce,V019,Mainland Supplier 19,EA,21,6.42,12
+SKU0177,Fresh Produce Item 0177,Fresh Produce,V027,HFA Supplier 27,CS,18,8.34,8
+SKU0178,Dairy Item 0178,Dairy,V026,Mainland Supplier 26,LB,5,2.09,6
+SKU0179,Bakery Item 0179,Bakery,V010,HFA Supplier 10,LB,12,14.74,10
+SKU0180,Dairy Item 0180,Dairy,V014,Mainland Supplier 14,LB,11,1.53,12
+SKU0181,Fresh Produce Item 0181,Fresh Produce,V018,HFA Supplier 18,EA,11,5.7,8
+SKU0182,Deli Item 0182,Deli,V014,Mainland Supplier 14,EA,15,5.42,8
+SKU0183,Meat Item 0183,Meat,V008,Mainland Supplier 08,EA,9,5.53,6
+SKU0184,Seafood Item 0184,Seafood,V021,Mainland Supplier 21,LB,6,9.18,24
+SKU0185,Deli Item 0185,Deli,V017,HFA Supplier 17,CS,3,2.76,1
+SKU0186,Dairy Item 0186,Dairy,V011,HFA Supplier 11,CS,8,2.67,10
+SKU0187,Dairy Item 0187,Dairy,V007,HFA Supplier 07,EA,5,4.7,10
+SKU0188,Bakery Item 0188,Bakery,V003,HFA Supplier 03,CS,19,7.57,6
+SKU0189,Fresh Produce Item 0189,Fresh Produce,V022,Mainland Supplier 22,LB,15,3.77,10
+SKU0190,Bakery Item 0190,Bakery,V019,Mainland Supplier 19,EA,14,6.29,1
+SKU0191,Fresh Produce Item 0191,Fresh Produce,V002,Mainland Supplier 02,LB,9,4.09,10
+SKU0192,Bakery Item 0192,Bakery,V007,HFA Supplier 07,CS,20,6.93,1
+SKU0193,Dairy Item 0193,Dairy,V025,Mainland Supplier 25,CS,10,3.03,12
+SKU0194,Bakery Item 0194,Bakery,V001,Mainland Supplier 01,CS,21,5.67,24
+SKU0195,Deli Item 0195,Deli,V016,HFA Supplier 16,EA,13,4.55,1
+SKU0196,Meat Item 0196,Meat,V009,HFA Supplier 09,CS,3,4.22,1
+SKU0197,Deli Item 0197,Deli,V010,HFA Supplier 10,CS,17,6.67,12
+SKU0198,Bakery Item 0198,Bakery,V007,HFA Supplier 07,LB,14,9.73,24
+SKU0199,Dairy Item 0199,Dairy,V018,HFA Supplier 18,CS,5,6.02,24
+SKU0200,Dairy Item 0200,Dairy,V025,Mainland Supplier 25,LB,14,5.17,10
+SKU0201,Seafood Item 0201,Seafood,V004,HFA Supplier 04,CS,11,8.16,1
+SKU0202,Fresh Produce Item 0202,Fresh Produce,V010,HFA Supplier 10,LB,16,4.1,12
+SKU0203,Fresh Produce Item 0203,Fresh Produce,V009,HFA Supplier 09,EA,11,5.54,6
+SKU0204,Deli Item 0204,Deli,V019,Mainland Supplier 19,CS,6,7.52,1
+SKU0205,Meat Item 0205,Meat,V006,HFA Supplier 06,EA,13,3.11,8
+SKU0206,Bakery Item 0206,Bakery,V002,Mainland Supplier 02,LB,11,3.06,6
+SKU0207,Meat Item 0207,Meat,V027,HFA Supplier 27,CS,5,14.16,12
+SKU0208,Dairy Item 0208,Dairy,V014,Mainland Supplier 14,EA,9,6.77,24
+SKU0209,Seafood Item 0209,Seafood,V007,HFA Supplier 07,CS,14,4.05,1
+SKU0210,Fresh Produce Item 0210,Fresh Produce,V012,HFA Supplier 12,LB,20,2.59,24
+SKU0211,Meat Item 0211,Meat,V017,HFA Supplier 17,EA,8,7.8,6
+SKU0212,Seafood Item 0212,Seafood,V026,Mainland Supplier 26,EA,3,8.1,6
+SKU0213,Meat Item 0213,Meat,V015,HFA Supplier 15,LB,11,6.8,8
+SKU0214,Deli Item 0214,Deli,V008,Mainland Supplier 08,EA,10,4.6,24
+SKU0215,Dairy Item 0215,Dairy,V023,HFA Supplier 23,CS,8,2.61,8
+SKU0216,Deli Item 0216,Deli,V016,HFA Supplier 16,LB,17,12.28,1
+SKU0217,Fresh Produce Item 0217,Fresh Produce,V025,Mainland Supplier 25,CS,18,4.57,8
+SKU0218,Deli Item 0218,Deli,V012,HFA Supplier 12,CS,19,7.73,6
+SKU0219,Meat Item 0219,Meat,V013,HFA Supplier 13,EA,3,15.44,8
+SKU0220,Fresh Produce Item 0220,Fresh Produce,V016,HFA Supplier 16,LB,21,4.79,10
+SKU0221,Seafood Item 0221,Seafood,V022,Mainland Supplier 22,CS,8,3.34,10
+SKU0222,Meat Item 0222,Meat,V025,Mainland Supplier 25,LB,16,2.82,1
+SKU0223,Bakery Item 0223,Bakery,V011,HFA Supplier 11,CS,6,42.69,10
+SKU0224,Fresh Produce Item 0224,Fresh Produce,V004,HFA Supplier 04,CS,6,5.69,12
+SKU0225,Fresh Produce Item 0225,Fresh Produce,V021,Mainland Supplier 21,CS,14,13.21,24
+SKU0226,Fresh Produce Item 0226,Fresh Produce,V008,Mainland Supplier 08,EA,6,18.61,10
+SKU0227,Bakery Item 0227,Bakery,V001,Mainland Supplier 01,EA,14,3.98,24
+SKU0228,Fresh Produce Item 0228,Fresh Produce,V016,HFA Supplier 16,CS,16,4.01,6
+SKU0229,Dairy Item 0229,Dairy,V004,HFA Supplier 04,CS,13,4.08,24
+SKU0230,Bakery Item 0230,Bakery,V021,Mainland Supplier 21,LB,12,3.43,10
+SKU0231,Fresh Produce Item 0231,Fresh Produce,V021,Mainland Supplier 21,LB,3,13.91,24
+SKU0232,Dairy Item 0232,Dairy,V011,HFA Supplier 11,EA,16,7.23,8
+SKU0233,Meat Item 0233,Meat,V016,HFA Supplier 16,CS,9,5.14,1
+SKU0234,Fresh Produce Item 0234,Fresh Produce,V019,Mainland Supplier 19,CS,19,8.85,8
+SKU0235,Meat Item 0235,Meat,V016,HFA Supplier 16,CS,8,2.6,12
+SKU0236,Bakery Item 0236,Bakery,V017,HFA Supplier 17,CS,14,6.34,10
+SKU0237,Dairy Item 0237,Dairy,V026,Mainland Supplier 26,EA,13,6.67,10
+SKU0238,Fresh Produce Item 0238,Fresh Produce,V022,Mainland Supplier 22,LB,5,6.35,10
+SKU0239,Fresh Produce Item 0239,Fresh Produce,V020,Mainland Supplier 20,LB,11,6.96,10
+SKU0240,Fresh Produce Item 0240,Fresh Produce,V015,HFA Supplier 15,EA,14,4.93,24

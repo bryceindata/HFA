@@ -1,0 +1,56 @@
+promo_id,chain,category,mechanic,discount_pct,start_date,end_date,forecast_uplift_pct
+P92793,Club Chain B,Fresh Produce,Ad Feature,12.8,2025-10-10,2025-10-19,15.3
+P63054,Local Grocer A,Bakery,Price Reduction,20.3,2025-11-25,2025-12-03,18.5
+P70824,Club Chain B,Fresh Produce,Price Reduction,25.1,2025-11-15,2025-11-22,29.3
+P35551,Local Grocer A,Meat,Price Reduction,17.9,2025-12-02,2025-12-10,8.3
+P57575,Retailer C,Meat,Display,19.4,2025-11-24,2025-11-29,30.5
+P15712,Club Chain B,Deli,Display,19.7,2025-10-03,2025-10-11,20.7
+P51482,Retailer C,Bakery,Display,12.1,2025-12-05,2025-12-10,5.0
+P88062,Club Chain B,Fresh Produce,Price Reduction,17.4,2025-09-26,2025-10-05,25.2
+P24058,Local Grocer A,Dairy,Ad Feature,3.0,2025-10-17,2025-10-24,37.5
+P60661,Retailer C,Seafood,Display,15.4,2025-10-02,2025-10-11,5.0
+P27394,Club Chain B,Seafood,Ad Feature,3.8,2025-11-03,2025-11-09,16.8
+P49756,Local Grocer A,Fresh Produce,BOGO,9.0,2025-09-20,2025-09-25,29.8
+P52965,Retailer C,Dairy,Display,14.5,2025-09-20,2025-09-26,14.1
+P88081,Club Chain B,Meat,Price Reduction,11.9,2025-12-24,2025-12-30,8.4
+P61338,Retailer C,Dairy,BOGO,9.8,2025-10-22,2025-10-31,20.1
+P18484,Local Grocer A,Seafood,Price Reduction,12.8,2025-10-11,2025-10-19,12.7
+P81383,Club Chain B,Deli,Display,13.6,2025-10-18,2025-10-23,15.5
+P23791,Local Grocer A,Seafood,Price Reduction,16.0,2025-11-23,2025-11-30,16.3
+P21020,Club Chain B,Deli,BOGO,10.1,2025-11-25,2025-12-02,5.0
+P75336,Local Grocer A,Seafood,Ad Feature,9.6,2025-09-28,2025-10-03,53.0
+P27423,Local Grocer A,Dairy,Ad Feature,16.7,2025-11-13,2025-11-22,33.7
+P98356,Club Chain B,Deli,BOGO,17.6,2025-12-05,2025-12-11,9.2
+P97087,Retailer C,Deli,Price Reduction,9.4,2025-10-23,2025-11-01,9.2
+P46621,Club Chain B,Meat,Display,9.2,2025-12-24,2025-12-29,33.4
+P44122,Club Chain B,Meat,BOGO,5.8,2025-11-01,2025-11-08,26.9
+P34344,Club Chain B,Dairy,BOGO,18.4,2025-12-12,2025-12-21,21.0
+P46877,Local Grocer A,Dairy,BOGO,17.5,2025-11-27,2025-12-06,23.9
+P61913,Club Chain B,Fresh Produce,Display,7.8,2025-10-11,2025-10-18,14.0
+P78984,Local Grocer A,Deli,BOGO,3.1,2025-11-07,2025-11-15,5.0
+P95632,Retailer C,Fresh Produce,Ad Feature,3.1,2025-12-26,2026-01-03,25.7
+P10588,Local Grocer A,Fresh Produce,Ad Feature,4.8,2025-10-01,2025-10-08,7.5
+P59004,Local Grocer A,Seafood,Price Reduction,15.7,2025-10-03,2025-10-09,29.7
+P25625,Club Chain B,Dairy,Price Reduction,16.2,2025-09-24,2025-09-29,12.1
+P86440,Local Grocer A,Deli,BOGO,14.3,2025-12-04,2025-12-13,16.7
+P77196,Local Grocer A,Meat,BOGO,9.3,2025-09-11,2025-09-18,17.0
+P44071,Club Chain B,Deli,Price Reduction,3.0,2025-09-08,2025-09-14,11.4
+P88138,Local Grocer A,Bakery,Display,17.3,2025-10-13,2025-10-22,13.2
+P58327,Local Grocer A,Fresh Produce,Display,13.7,2025-09-13,2025-09-18,25.7
+P36735,Local Grocer A,Fresh Produce,Display,20.3,2025-10-11,2025-10-19,19.0
+P95412,Local Grocer A,Deli,BOGO,10.7,2025-12-23,2025-12-31,24.0
+P63607,Local Grocer A,Meat,Display,9.0,2025-10-04,2025-10-10,5.0
+P50920,Local Grocer A,Deli,Price Reduction,6.1,2025-12-02,2025-12-08,21.1
+P74962,Local Grocer A,Fresh Produce,Ad Feature,13.9,2025-09-10,2025-09-17,9.8
+P23289,Local Grocer A,Seafood,Ad Feature,21.2,2025-09-18,2025-09-23,26.2
+P30257,Retailer C,Deli,Price Reduction,11.9,2025-12-04,2025-12-09,5.0
+P62136,Retailer C,Dairy,Display,3.0,2025-12-24,2026-01-02,9.3
+P97531,Club Chain B,Meat,Display,4.1,2025-12-28,2026-01-03,13.8
+P50941,Club Chain B,Fresh Produce,Display,8.4,2025-10-27,2025-11-03,12.9
+P12387,Club Chain B,Seafood,Display,4.0,2025-12-03,2025-12-09,15.3
+P61213,Retailer C,Dairy,Ad Feature,14.9,2025-11-03,2025-11-09,20.8
+P66906,Local Grocer A,Fresh Produce,BOGO,8.0,2025-12-21,2025-12-27,25.7
+P21860,Club Chain B,Fresh Produce,Ad Feature,14.6,2025-11-08,2025-11-16,18.6
+P70411,Retailer C,Meat,BOGO,13.9,2025-12-22,2025-12-30,30.1
+P16775,Local Grocer A,Fresh Produce,BOGO,12.0,2025-12-11,2025-12-17,13.4
+P21669,Retailer C,Seafood,Display,19.3,2025-09-14,2025-09-23,20.4
